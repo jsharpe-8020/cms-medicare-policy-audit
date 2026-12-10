@@ -1,0 +1,583 @@
+{
+  "fetch_date": "2026-12-09",
+  "source_urls": {
+    "all_lcd.zip": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/all_lcd.zip",
+    "all_article.zip": "https://downloads.cms.gov/medicare-coverage-database/downloads/exports/all_article.zip"
+  },
+  "ama_cpt_redaction_policy": "ZERO AMA CPT code descriptions are copied, stored in SQLite, or redistributed. long_description and short_description columns are stripped at ingest from lcd_x_hcpc_code and article_x_hcpc_code; only structural counts, IDs, and public-domain ICD-10-CM/CMS metrics are reported.",
+  "zip_archives": {
+    "all_lcd.zip": {
+      "size_bytes": 34917807,
+      "nested_inner_zips": [
+        "all_lcd_csv.zip"
+      ],
+      "csv_count": 30
+    },
+    "all_article.zip": {
+      "size_bytes": 43353106,
+      "nested_inner_zips": [
+        "all_article_csv.zip"
+      ],
+      "csv_count": 37
+    }
+  },
+  "csv_files": {
+    "all_lcd_csv": {
+      "contractor.csv": 144,
+      "contractor_jurisdiction.csv": 337,
+      "contractor_oversight.csv": 144,
+      "contractor_subtype_lookup.csv": 4,
+      "contractor_type_lookup.csv": 13,
+      "dmerc_region_lookup.csv": 14,
+      "draft_contact_lookup.csv": 167,
+      "lcd.csv": 1030,
+      "lcd_future_retire.csv": 60,
+      "lcd_related_documents.csv": 4602,
+      "lcd_related_ncd_documents.csv": 2356,
+      "lcd_related_source_icd9.csv": 47,
+      "lcd_url_type_lookup.csv": 1,
+      "lcd_x_advisory_committee.csv": 123,
+      "lcd_x_contractor.csv": 14529,
+      "lcd_x_hcpc_code.csv": 2320,
+      "lcd_x_hcpc_code_group.csv": 113,
+      "lcd_x_primary_jurisdiction.csv": 242,
+      "lcd_x_reason_change.csv": 1032,
+      "lcd_x_requestor_letters.csv": 52,
+      "lcd_x_revision_history.csv": 7632,
+      "lcd_x_sticky_note.csv": 28,
+      "lcd_x_synopsis_changes_fields.csv": 29,
+      "lcd_x_urls.csv": 120,
+      "reason_change_lookup.csv": 108,
+      "region_lookup.csv": 11,
+      "state_lookup.csv": 63,
+      "state_x_region.csv": 63,
+      "synopsis_changes_fields_lookup.csv": 17,
+      "update_period.csv": 1227
+    },
+    "all_article_csv": {
+      "article.csv": 2188,
+      "article_future_retire.csv": 52,
+      "article_related_documents.csv": 6152,
+      "article_related_ncd_documents.csv": 4319,
+      "article_related_source_icd9.csv": 117,
+      "article_type_lookup.csv": 6,
+      "article_url_type_lookup.csv": 4,
+      "article_x_bill_code.csv": 1323,
+      "article_x_code_table.csv": 1533,
+      "article_x_contractor.csv": 30311,
+      "article_x_hcpc_code.csv": 20648,
+      "article_x_hcpc_code_group.csv": 2082,
+      "article_x_hcpc_modifier.csv": 655,
+      "article_x_hcpc_modifier_group.csv": 1285,
+      "article_x_icd10_covered.csv": 458907,
+      "article_x_icd10_covered_group.csv": 2573,
+      "article_x_icd10_noncovered.csv": 52335,
+      "article_x_icd10_noncovered_group.csv": 1353,
+      "article_x_icd10_pcs_code.csv": 283,
+      "article_x_icd10_pcs_code_group.csv": 1300,
+      "article_x_other_coding_group.csv": 1221,
+      "article_x_primary_jurisdiction.csv": 260,
+      "article_x_response_to_comment.csv": 7999,
+      "article_x_revenue_code.csv": 3132,
+      "article_x_revision_history.csv": 10414,
+      "article_x_sticky_note.csv": 34,
+      "article_x_urls.csv": 5456,
+      "contractor.csv": 144,
+      "contractor_jurisdiction.csv": 337,
+      "contractor_oversight.csv": 144,
+      "contractor_subtype_lookup.csv": 4,
+      "contractor_type_lookup.csv": 13,
+      "dmerc_region_lookup.csv": 14,
+      "region_lookup.csv": 11,
+      "state_lookup.csv": 63,
+      "state_x_region.csv": 63,
+      "update_period.csv": 1227
+    }
+  },
+  "sqlite_tables_loaded": {
+    "article": {
+      "column_count": 27,
+      "columns": [
+        "article_id",
+        "article_version",
+        "article_type",
+        "title",
+        "article_pub_date",
+        "article_eff_date",
+        "article_end_date",
+        "description",
+        "other_comments",
+        "sad_url",
+        "thirty_percent",
+        "status",
+        "last_updated",
+        "history_exp",
+        "key_article",
+        "icd9_covered_para",
+        "icd9_noncovered_para",
+        "revenue_para",
+        "article_rev_end_date",
+        "source_article_id",
+        "date_retired",
+        "keywords",
+        "icd10_doc",
+        "add_icd10_info",
+        "cms_cov_policy",
+        "display_id",
+        "reference_article"
+      ]
+    },
+    "article_related_documents": {
+      "column_count": 9,
+      "columns": [
+        "article_id",
+        "article_version",
+        "related_num",
+        "r_article_id",
+        "r_article_version",
+        "r_lcd_id",
+        "r_lcd_version",
+        "r_contractor_id",
+        "last_updated"
+      ]
+    },
+    "article_type_lookup": {
+      "column_count": 3,
+      "columns": [
+        "article_type_id",
+        "description",
+        "last_updated"
+      ]
+    },
+    "article_x_contractor": {
+      "column_count": 7,
+      "columns": [
+        "article_id",
+        "article_version",
+        "article_type",
+        "contractor_id",
+        "contractor_type_id",
+        "contractor_version",
+        "last_updated"
+      ]
+    },
+    "article_x_hcpc_code": {
+      "column_count": 7,
+      "columns": [
+        "article_id",
+        "article_version",
+        "hcpc_code_id",
+        "hcpc_code_version",
+        "hcpc_code_group",
+        "range",
+        "last_updated"
+      ]
+    },
+    "article_x_hcpc_code_group": {
+      "column_count": 5,
+      "columns": [
+        "article_id",
+        "article_version",
+        "hcpc_code_group",
+        "paragraph",
+        "last_updated"
+      ]
+    },
+    "article_x_icd10_covered": {
+      "column_count": 10,
+      "columns": [
+        "article_id",
+        "article_version",
+        "icd10_code_id",
+        "icd10_code_version",
+        "icd10_covered_group",
+        "range",
+        "sort_order",
+        "description",
+        "last_updated",
+        "asterisk"
+      ]
+    },
+    "article_x_icd10_covered_group": {
+      "column_count": 6,
+      "columns": [
+        "article_id",
+        "article_version",
+        "icd10_covered_group",
+        "paragraph",
+        "last_updated",
+        "icd10_covered_ast"
+      ]
+    },
+    "article_x_icd10_noncovered": {
+      "column_count": 9,
+      "columns": [
+        "article_id",
+        "article_version",
+        "icd10_code_id",
+        "icd10_code_version",
+        "icd10_noncovered_group",
+        "range",
+        "sort_order",
+        "description",
+        "last_updated"
+      ]
+    },
+    "article_x_revision_history": {
+      "column_count": 6,
+      "columns": [
+        "article_id",
+        "article_version",
+        "rev_hist_num",
+        "rev_hist_date",
+        "rev_hist_exp",
+        "last_updated"
+      ]
+    },
+    "contractor": {
+      "column_count": 23,
+      "columns": [
+        "contractor_id",
+        "contractor_type_id",
+        "contractor_version",
+        "contractor_bus_name",
+        "contractor_number",
+        "dmerc_rgn",
+        "address1",
+        "address2",
+        "address3",
+        "city",
+        "state_id",
+        "zipcode",
+        "phone",
+        "fax",
+        "status",
+        "last_updated",
+        "url",
+        "email",
+        "ignore",
+        "status_flag",
+        "cmd_name",
+        "cmd_title",
+        "contractor_subtype_id"
+      ]
+    },
+    "lcd": {
+      "column_count": 48,
+      "columns": [
+        "lcd_id",
+        "lcd_version",
+        "display_id",
+        "title",
+        "determination_number",
+        "cms_cov_policy",
+        "orig_det_eff_date",
+        "ent_det_end_date",
+        "rev_eff_date",
+        "rev_end_date",
+        "indication",
+        "diagnoses_support",
+        "icd9_dont_support_para",
+        "icd9_dont_support_ast",
+        "diagnoses_dont_support",
+        "coding_guidelines",
+        "doc_reqs",
+        "appendices",
+        "util_guide",
+        "source_info",
+        "adv_meeting",
+        "comment_start_dt",
+        "comment_end_dt",
+        "notice_start_dt",
+        "rev_hist_num",
+        "history_exp",
+        "last_reviewed_on",
+        "thirty_percent",
+        "status",
+        "last_updated",
+        "draft_contact",
+        "revenue_para",
+        "source_lcd_id",
+        "add_icd10_info",
+        "keywords",
+        "associated_info",
+        "notice_end_dt",
+        "date_retired",
+        "draft_released_date",
+        "icd10_doc",
+        "synopsis_changes",
+        "bibliography",
+        "summary_of_evidence",
+        "analysis_of_evidence",
+        "mcd_publish_date",
+        "issue",
+        "issue_change",
+        "mac_initiated"
+      ]
+    },
+    "lcd_related_documents": {
+      "column_count": 9,
+      "columns": [
+        "lcd_id",
+        "lcd_version",
+        "related_num",
+        "r_article_id",
+        "r_article_version",
+        "r_lcd_id",
+        "r_lcd_version",
+        "r_contractor_id",
+        "last_updated"
+      ]
+    },
+    "lcd_x_contractor": {
+      "column_count": 6,
+      "columns": [
+        "lcd_id",
+        "lcd_version",
+        "contractor_id",
+        "contractor_type_id",
+        "contractor_version",
+        "last_updated"
+      ]
+    },
+    "lcd_x_hcpc_code": {
+      "column_count": 7,
+      "columns": [
+        "lcd_id",
+        "lcd_version",
+        "hcpc_code_id",
+        "hcpc_code_version",
+        "hcpc_code_group",
+        "last_updated",
+        "range"
+      ]
+    },
+    "lcd_x_hcpc_code_group": {
+      "column_count": 5,
+      "columns": [
+        "lcd_id",
+        "lcd_version",
+        "hcpc_code_group",
+        "paragraph",
+        "last_updated"
+      ]
+    },
+    "lcd_x_revision_history": {
+      "column_count": 6,
+      "columns": [
+        "lcd_id",
+        "lcd_version",
+        "rev_hist_num",
+        "rev_hist_date",
+        "rev_hist_exp",
+        "last_updated"
+      ]
+    }
+  },
+  "lcd_counts": {
+    "total": 1030,
+    "active": 851,
+    "retired": 79,
+    "proposed_or_draft": 100,
+    "moldx_strict_count": 251,
+    "moldx_molecular_oncology_total": 280,
+    "moldx_molecular_oncology_by_status": {
+      "active": 199,
+      "retired": 50,
+      "proposed_or_draft": 31
+    }
+  },
+  "article_counts": {
+    "total": 2188,
+    "active": 1961,
+    "retired": 137,
+    "proposed_or_draft": 90,
+    "billing_and_coding_articles_total": 1221,
+    "billing_and_coding_articles_by_status": {
+      "active": 1007,
+      "retired": 124,
+      "proposed_or_draft": 90
+    },
+    "by_article_type": {
+      "Billing and Coding": {
+        "article_type_id": "6",
+        "count": 1221
+      },
+      "Response to Comments": {
+        "article_type_id": "5",
+        "count": 835
+      },
+      "Article": {
+        "article_type_id": "1",
+        "count": 124
+      },
+      "SAD Exclusion Article": {
+        "article_type_id": "3",
+        "count": 8
+      }
+    }
+  },
+  "linkage_and_coding_tables": {
+    "lcd_revision_history_rows": 7632,
+    "article_revision_history_rows": 10414,
+    "total_revision_history_rows": 18046,
+    "lcds_linking_to_any_article": 1009,
+    "lcds_linking_to_billing_and_coding_article": 950,
+    "lcds_linking_to_billing_and_coding_article_pct": 92.23,
+    "lcds_linking_to_a5xxxx_article": 890,
+    "lcds_linking_to_a6xxxx_article": 182,
+    "lcds_joined_to_article_icd10_covered_codes": 891,
+    "lcds_joined_to_article_icd10_covered_pct": 86.5,
+    "articles_with_icd10_covered_rows": 1041,
+    "article_x_icd10_covered_rows": 458907,
+    "unique_icd10_covered_codes": 56749,
+    "article_x_icd10_noncovered_rows": 52335,
+    "article_x_hcpc_code_rows_count_only": 20648,
+    "lcd_x_hcpc_code_rows_count_only": 2320,
+    "lcd_prose_column_nonempty_counts": {
+      "indication": 1030,
+      "diagnoses_support": 0,
+      "diagnoses_dont_support": 0,
+      "coding_guidelines": 0,
+      "doc_reqs": 0,
+      "util_guide": 0,
+      "associated_info": 500,
+      "summary_of_evidence": 653,
+      "analysis_of_evidence": 654
+    }
+  },
+  "revision_history_classification": {
+    "lcd_all_historical": {
+      "total_rows": 7632,
+      "exclusive_counts": {
+        "code_table_only": 2343,
+        "prose_clinical": 657,
+        "both": 1297,
+        "admin_only": 3335,
+        "admin_only_explicit_rule": 3097,
+        "admin_only_fallback_generic": 238
+      },
+      "exclusive_pcts": {
+        "code_table_only_pct": 30.7,
+        "prose_clinical_pct": 8.61,
+        "both_pct": 16.99,
+        "admin_only_pct": 43.7
+      },
+      "headline_pcts": {
+        "mentions_structured_code_or_table_edit_pct": 47.69,
+        "mentions_prose_clinical_criteria_edit_pct": 25.6,
+        "administrative_or_annual_review_only_pct": 43.7
+      }
+    },
+    "lcd_post_cr10901_2020_plus": {
+      "total_rows": 2617,
+      "exclusive_counts": {
+        "code_table_only": 186,
+        "prose_clinical": 317,
+        "both": 190,
+        "admin_only": 1924,
+        "admin_only_explicit_rule": 1829,
+        "admin_only_fallback_generic": 95
+      },
+      "exclusive_pcts": {
+        "code_table_only_pct": 7.11,
+        "prose_clinical_pct": 12.11,
+        "both_pct": 7.26,
+        "admin_only_pct": 73.52
+      },
+      "headline_pcts": {
+        "mentions_structured_code_or_table_edit_pct": 14.37,
+        "mentions_prose_clinical_criteria_edit_pct": 19.37,
+        "administrative_or_annual_review_only_pct": 73.52
+      }
+    },
+    "article_all_historical": {
+      "total_rows": 10414,
+      "exclusive_counts": {
+        "code_table_only": 4394,
+        "prose_clinical": 258,
+        "both": 2528,
+        "admin_only": 3234,
+        "admin_only_explicit_rule": 2727,
+        "admin_only_fallback_generic": 507
+      },
+      "exclusive_pcts": {
+        "code_table_only_pct": 42.19,
+        "prose_clinical_pct": 2.48,
+        "both_pct": 24.28,
+        "admin_only_pct": 31.05
+      },
+      "headline_pcts": {
+        "mentions_structured_code_or_table_edit_pct": 66.47,
+        "mentions_prose_clinical_criteria_edit_pct": 26.75,
+        "administrative_or_annual_review_only_pct": 31.05
+      }
+    },
+    "article_post_cr10901_2020_plus": {
+      "total_rows": 7771,
+      "exclusive_counts": {
+        "code_table_only": 3161,
+        "prose_clinical": 123,
+        "both": 2269,
+        "admin_only": 2218,
+        "admin_only_explicit_rule": 1929,
+        "admin_only_fallback_generic": 289
+      },
+      "exclusive_pcts": {
+        "code_table_only_pct": 40.68,
+        "prose_clinical_pct": 1.58,
+        "both_pct": 29.2,
+        "admin_only_pct": 28.54
+      },
+      "headline_pcts": {
+        "mentions_structured_code_or_table_edit_pct": 69.88,
+        "mentions_prose_clinical_criteria_edit_pct": 30.78,
+        "administrative_or_annual_review_only_pct": 28.54
+      }
+    },
+    "combined_all_historical": {
+      "total_rows": 18046,
+      "exclusive_counts": {
+        "code_table_only": 6737,
+        "prose_clinical": 915,
+        "both": 3825,
+        "admin_only": 6569,
+        "admin_only_explicit_rule": 5824,
+        "admin_only_fallback_generic": 745
+      },
+      "exclusive_pcts": {
+        "code_table_only_pct": 37.33,
+        "prose_clinical_pct": 5.07,
+        "both_pct": 21.2,
+        "admin_only_pct": 36.4
+      },
+      "headline_pcts": {
+        "mentions_structured_code_or_table_edit_pct": 58.53,
+        "mentions_prose_clinical_criteria_edit_pct": 26.27,
+        "administrative_or_annual_review_only_pct": 36.4
+      }
+    },
+    "combined_post_cr10901_2020_plus": {
+      "total_rows": 10388,
+      "exclusive_counts": {
+        "code_table_only": 3347,
+        "prose_clinical": 440,
+        "both": 2459,
+        "admin_only": 4142,
+        "admin_only_explicit_rule": 3758,
+        "admin_only_fallback_generic": 384
+      },
+      "exclusive_pcts": {
+        "code_table_only_pct": 32.22,
+        "prose_clinical_pct": 4.24,
+        "both_pct": 23.67,
+        "admin_only_pct": 39.87
+      },
+      "headline_pcts": {
+        "mentions_structured_code_or_table_edit_pct": 55.89,
+        "mentions_prose_clinical_criteria_edit_pct": 27.91,
+        "administrative_or_annual_review_only_pct": 39.87
+      }
+    }
+  }
+}

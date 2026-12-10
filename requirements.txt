@@ -1,0 +1,7 @@
+# Part 1 (pipeline/ + colab/rewards.py + unit tests) uses Python 3.9+ standard library only.
+# Part 2 (Colab Ultra GPU training) installs Unsloth + TRL inside colab/train_cms_rlvr_3b.ipynb:
+#   unsloth
+#   trl
+#   datasets
+#   accelerate
+#   bitsandbytes

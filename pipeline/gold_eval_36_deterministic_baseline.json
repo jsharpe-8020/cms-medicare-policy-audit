@@ -1,0 +1,27 @@
+{
+  "eval_set": "pipeline/gold_eval_36.jsonl",
+  "annotation_method": "Blind model-assisted semantic extraction (Gemini Flash) from raw CMS indication_prose + latest_revisions_text (zero deterministic_parse hints shown)",
+  "record_count": 36,
+  "cleaned_32_count": 32,
+  "deterministic_sqlite_regex_frozen_36": {
+    "mean_total_reward": 0.6336,
+    "pass_at_1_rate": 0.0833,
+    "json_validity_rate": 1.0,
+    "mean_linked_article_f1": 1.0,
+    "change_category_accuracy": 0.6389,
+    "mean_clinical_criteria_f1_all": 0.2004,
+    "mean_negated_exclusions_f1_all": 0.2996
+  },
+  "deterministic_sqlite_regex_cleaned_32": {
+    "clause_only_composite_f1": 0.2228,
+    "clause_only_row_ci95": {
+      "mean": 0.2124,
+      "ci95_low": 0.1629,
+      "ci95_high": 0.2631
+    },
+    "nonempty_criteria_f1": 0.188,
+    "nonempty_exclusions_f1": 0.2577,
+    "exclusion_abstention_fp_rate": 0.5833,
+    "change_category_accuracy": 0.6875
+  }
+}

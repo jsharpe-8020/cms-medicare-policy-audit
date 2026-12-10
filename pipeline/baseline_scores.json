@@ -1,0 +1,231 @@
+{
+  "eval_split": {
+    "seed": 42,
+    "total_records": 200,
+    "eligible_pool_total": 797,
+    "disjoint_train_pool_size": 597,
+    "strata_counts": {
+      "general": 100,
+      "moldx_oncology": 100
+    },
+    "status_counts": {
+      "A": 174,
+      "R": 26
+    },
+    "eval_200_path": "data/cms_mcd/eval_200.jsonl",
+    "sample_5_path": "pipeline/eval_sample_5.jsonl",
+    "sample_5_lcd_ids": [
+      "L37001",
+      "L33420",
+      "L35073",
+      "L33609",
+      "L34228"
+    ]
+  },
+  "overall": {
+    "record_count": 200,
+    "json_validity": {
+      "valid_count": 200,
+      "json_validity_rate_pct": 100.0
+    },
+    "linked_article_join_coverage": {
+      "linked_any_article_count": 200,
+      "linked_any_article_pct": 100.0,
+      "linked_billing_and_coding_article_count": 200,
+      "linked_billing_and_coding_article_pct": 100.0
+    },
+    "deterministic_code_table_extraction": {
+      "lcds_with_article_icd10_covered_count": 185,
+      "lcds_with_article_icd10_covered_pct": 92.5,
+      "lcds_missing_article_icd10_table_count": 15,
+      "lcds_missing_article_icd10_table_pct": 7.5,
+      "lcds_with_article_icd10_noncovered_pct": 21.5,
+      "mean_article_icd10_codes_per_lcd": 461.5,
+      "median_article_icd10_codes_per_lcd": 35,
+      "lcds_with_icd10_in_lcd_prose_count": 0,
+      "lcds_with_icd10_in_lcd_prose_pct": 0.0
+    },
+    "deterministic_prose_clause_extraction": {
+      "negated_exclusion_clauses_coverage_pct": 61.5,
+      "mean_negated_exclusion_clauses": 2.05,
+      "frequency_or_threshold_clauses_coverage_pct": 51.5,
+      "mean_frequency_or_threshold_clauses": 1.89,
+      "prior_auth_or_doc_triggers_coverage_pct": 63.0,
+      "mean_prior_auth_or_doc_triggers": 1.62
+    },
+    "revision_coverage_and_prose_gap": {
+      "total_revision_rows": 1620,
+      "all_time_code_table_only_pct": 29.88,
+      "all_time_prose_clinical_only_pct": 6.6,
+      "all_time_both_pct": 13.27,
+      "all_time_admin_only_pct": 50.25,
+      "post_2020_revision_rows": 623,
+      "post_2020_code_table_only_pct": 5.78,
+      "post_2020_prose_clinical_only_pct": 10.75,
+      "post_2020_both_pct": 1.77,
+      "post_2020_admin_only_pct": 81.7,
+      "latest_revision_distribution": {
+        "code_table_only": 24,
+        "prose_clinical": 14,
+        "admin_only": 150,
+        "both": 12
+      },
+      "lcds_with_any_prose_clinical_revision_count": 106,
+      "lcds_with_any_prose_clinical_revision_pct": 53.0,
+      "lcds_with_prose_only_revision_count": 69,
+      "lcds_with_prose_only_revision_pct": 34.5
+    },
+    "deterministic_blind_spots_and_rlvr_headroom": {
+      "rich_prose_lcd_count_ge_500_chars": 190,
+      "rich_prose_zero_exclusion_clauses_pct": 35.79,
+      "rich_prose_zero_frequency_clauses_pct": 45.79,
+      "rich_prose_zero_doc_triggers_pct": 33.68,
+      "complex_conditional_eligibility_prose_count": 140,
+      "complex_conditional_eligibility_prose_pct": 70.0,
+      "cross_document_deferral_count": 92,
+      "cross_document_deferral_pct": 46.0,
+      "table_join_miss_or_prose_revision_gap_count": 113,
+      "table_join_miss_or_prose_revision_gap_pct": 56.5,
+      "total_rlvr_opportunity_records": 166,
+      "total_rlvr_opportunity_rate_pct": 83.0
+    }
+  },
+  "by_stratum": {
+    "moldx_oncology": {
+      "record_count": 100,
+      "json_validity": {
+        "valid_count": 100,
+        "json_validity_rate_pct": 100.0
+      },
+      "linked_article_join_coverage": {
+        "linked_any_article_count": 100,
+        "linked_any_article_pct": 100.0,
+        "linked_billing_and_coding_article_count": 100,
+        "linked_billing_and_coding_article_pct": 100.0
+      },
+      "deterministic_code_table_extraction": {
+        "lcds_with_article_icd10_covered_count": 89,
+        "lcds_with_article_icd10_covered_pct": 89.0,
+        "lcds_missing_article_icd10_table_count": 11,
+        "lcds_missing_article_icd10_table_pct": 11.0,
+        "lcds_with_article_icd10_noncovered_pct": 13.0,
+        "mean_article_icd10_codes_per_lcd": 124.2,
+        "median_article_icd10_codes_per_lcd": 13,
+        "lcds_with_icd10_in_lcd_prose_count": 0,
+        "lcds_with_icd10_in_lcd_prose_pct": 0.0
+      },
+      "deterministic_prose_clause_extraction": {
+        "negated_exclusion_clauses_coverage_pct": 46.0,
+        "mean_negated_exclusion_clauses": 1.2,
+        "frequency_or_threshold_clauses_coverage_pct": 43.0,
+        "mean_frequency_or_threshold_clauses": 1.43,
+        "prior_auth_or_doc_triggers_coverage_pct": 58.0,
+        "mean_prior_auth_or_doc_triggers": 0.76
+      },
+      "revision_coverage_and_prose_gap": {
+        "total_revision_rows": 668,
+        "all_time_code_table_only_pct": 22.01,
+        "all_time_prose_clinical_only_pct": 5.84,
+        "all_time_both_pct": 5.54,
+        "all_time_admin_only_pct": 66.62,
+        "post_2020_revision_rows": 360,
+        "post_2020_code_table_only_pct": 1.94,
+        "post_2020_prose_clinical_only_pct": 7.78,
+        "post_2020_both_pct": 0.56,
+        "post_2020_admin_only_pct": 89.72,
+        "latest_revision_distribution": {
+          "admin_only": 93,
+          "both": 1,
+          "code_table_only": 4,
+          "prose_clinical": 2
+        },
+        "lcds_with_any_prose_clinical_revision_count": 38,
+        "lcds_with_any_prose_clinical_revision_pct": 38.0,
+        "lcds_with_prose_only_revision_count": 30,
+        "lcds_with_prose_only_revision_pct": 30.0
+      },
+      "deterministic_blind_spots_and_rlvr_headroom": {
+        "rich_prose_lcd_count_ge_500_chars": 94,
+        "rich_prose_zero_exclusion_clauses_pct": 52.13,
+        "rich_prose_zero_frequency_clauses_pct": 54.26,
+        "rich_prose_zero_doc_triggers_pct": 38.3,
+        "complex_conditional_eligibility_prose_count": 62,
+        "complex_conditional_eligibility_prose_pct": 62.0,
+        "cross_document_deferral_count": 62,
+        "cross_document_deferral_pct": 62.0,
+        "table_join_miss_or_prose_revision_gap_count": 44,
+        "table_join_miss_or_prose_revision_gap_pct": 44.0,
+        "total_rlvr_opportunity_records": 75,
+        "total_rlvr_opportunity_rate_pct": 75.0
+      }
+    },
+    "general": {
+      "record_count": 100,
+      "json_validity": {
+        "valid_count": 100,
+        "json_validity_rate_pct": 100.0
+      },
+      "linked_article_join_coverage": {
+        "linked_any_article_count": 100,
+        "linked_any_article_pct": 100.0,
+        "linked_billing_and_coding_article_count": 100,
+        "linked_billing_and_coding_article_pct": 100.0
+      },
+      "deterministic_code_table_extraction": {
+        "lcds_with_article_icd10_covered_count": 96,
+        "lcds_with_article_icd10_covered_pct": 96.0,
+        "lcds_missing_article_icd10_table_count": 4,
+        "lcds_missing_article_icd10_table_pct": 4.0,
+        "lcds_with_article_icd10_noncovered_pct": 30.0,
+        "mean_article_icd10_codes_per_lcd": 798.8,
+        "median_article_icd10_codes_per_lcd": 164,
+        "lcds_with_icd10_in_lcd_prose_count": 0,
+        "lcds_with_icd10_in_lcd_prose_pct": 0.0
+      },
+      "deterministic_prose_clause_extraction": {
+        "negated_exclusion_clauses_coverage_pct": 77.0,
+        "mean_negated_exclusion_clauses": 2.9,
+        "frequency_or_threshold_clauses_coverage_pct": 60.0,
+        "mean_frequency_or_threshold_clauses": 2.34,
+        "prior_auth_or_doc_triggers_coverage_pct": 68.0,
+        "mean_prior_auth_or_doc_triggers": 2.49
+      },
+      "revision_coverage_and_prose_gap": {
+        "total_revision_rows": 952,
+        "all_time_code_table_only_pct": 35.4,
+        "all_time_prose_clinical_only_pct": 7.14,
+        "all_time_both_pct": 18.7,
+        "all_time_admin_only_pct": 38.76,
+        "post_2020_revision_rows": 263,
+        "post_2020_code_table_only_pct": 11.03,
+        "post_2020_prose_clinical_only_pct": 14.83,
+        "post_2020_both_pct": 3.42,
+        "post_2020_admin_only_pct": 70.72,
+        "latest_revision_distribution": {
+          "code_table_only": 20,
+          "prose_clinical": 12,
+          "admin_only": 57,
+          "both": 11
+        },
+        "lcds_with_any_prose_clinical_revision_count": 68,
+        "lcds_with_any_prose_clinical_revision_pct": 68.0,
+        "lcds_with_prose_only_revision_count": 39,
+        "lcds_with_prose_only_revision_pct": 39.0
+      },
+      "deterministic_blind_spots_and_rlvr_headroom": {
+        "rich_prose_lcd_count_ge_500_chars": 96,
+        "rich_prose_zero_exclusion_clauses_pct": 19.79,
+        "rich_prose_zero_frequency_clauses_pct": 37.5,
+        "rich_prose_zero_doc_triggers_pct": 29.17,
+        "complex_conditional_eligibility_prose_count": 78,
+        "complex_conditional_eligibility_prose_pct": 78.0,
+        "cross_document_deferral_count": 30,
+        "cross_document_deferral_pct": 30.0,
+        "table_join_miss_or_prose_revision_gap_count": 69,
+        "table_join_miss_or_prose_revision_gap_pct": 69.0,
+        "total_rlvr_opportunity_records": 91,
+        "total_rlvr_opportunity_rate_pct": 91.0
+      }
+    }
+  }
+}

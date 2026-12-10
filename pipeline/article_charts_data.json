@@ -1,0 +1,327 @@
+{
+  "fetch_date": "2026-12-09",
+  "billing_coding_articles_distinct": {
+    "a5xxxx": 1094,
+    "a6xxxx": 127,
+    "total": 1221
+  },
+  "revisions_by_year_lcd_vs_billing_article": [
+    {
+      "year": "2015",
+      "lcd": 1191,
+      "billing_article": 322
+    },
+    {
+      "year": "2016",
+      "lcd": 840,
+      "billing_article": 182
+    },
+    {
+      "year": "2017",
+      "lcd": 771,
+      "billing_article": 231
+    },
+    {
+      "year": "2018",
+      "lcd": 799,
+      "billing_article": 263
+    },
+    {
+      "year": "2019",
+      "lcd": 1414,
+      "billing_article": 1053
+    },
+    {
+      "year": "2020",
+      "lcd": 283,
+      "billing_article": 695
+    },
+    {
+      "year": "2021",
+      "lcd": 395,
+      "billing_article": 925
+    },
+    {
+      "year": "2022",
+      "lcd": 320,
+      "billing_article": 1019
+    },
+    {
+      "year": "2023",
+      "lcd": 324,
+      "billing_article": 1239
+    },
+    {
+      "year": "2024",
+      "lcd": 372,
+      "billing_article": 974
+    },
+    {
+      "year": "2025",
+      "lcd": 444,
+      "billing_article": 1045
+    },
+    {
+      "year": "2026",
+      "lcd": 479,
+      "billing_article": 1040
+    }
+  ],
+  "us_primary_ab_mac_map": {
+    "AK": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "AL": {
+      "lcds": 174,
+      "moldx": 43,
+      "mac": "Palmetto GBA"
+    },
+    "AR": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "AZ": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "CA": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "CO": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "CT": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "DC": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "DE": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "FL": {
+      "lcds": 79,
+      "moldx": 0,
+      "mac": "First Coast Service Options, Inc."
+    },
+    "GA": {
+      "lcds": 174,
+      "moldx": 43,
+      "mac": "Palmetto GBA"
+    },
+    "HI": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "IA": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Wisconsin Physicians Service Insurance Corporation"
+    },
+    "ID": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "IL": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "IN": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Wisconsin Physicians Service Insurance Corporation"
+    },
+    "KS": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Wisconsin Physicians Service Insurance Corporation"
+    },
+    "KY": {
+      "lcds": 143,
+      "moldx": 43,
+      "mac": "CGS Administrators, LLC"
+    },
+    "LA": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "MA": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "MD": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "ME": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "MI": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Wisconsin Physicians Service Insurance Corporation"
+    },
+    "MN": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "MO": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Wisconsin Physicians Service Insurance Corporation"
+    },
+    "MS": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "MT": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "NC": {
+      "lcds": 174,
+      "moldx": 43,
+      "mac": "Palmetto GBA"
+    },
+    "ND": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "NE": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Wisconsin Physicians Service Insurance Corporation"
+    },
+    "NH": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "NJ": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "NM": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "NV": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "NY": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "OH": {
+      "lcds": 143,
+      "moldx": 43,
+      "mac": "CGS Administrators, LLC"
+    },
+    "OK": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "OR": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "PA": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "RI": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "SC": {
+      "lcds": 174,
+      "moldx": 43,
+      "mac": "Palmetto GBA"
+    },
+    "SD": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "TN": {
+      "lcds": 174,
+      "moldx": 43,
+      "mac": "Palmetto GBA"
+    },
+    "TX": {
+      "lcds": 71,
+      "moldx": 0,
+      "mac": "Novitas Solutions, Inc."
+    },
+    "UT": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "VA": {
+      "lcds": 174,
+      "moldx": 43,
+      "mac": "Palmetto GBA"
+    },
+    "VT": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "WA": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    },
+    "WI": {
+      "lcds": 87,
+      "moldx": 0,
+      "mac": "Wellpoint Federal"
+    },
+    "WV": {
+      "lcds": 174,
+      "moldx": 43,
+      "mac": "Palmetto GBA"
+    },
+    "WY": {
+      "lcds": 110,
+      "moldx": 43,
+      "mac": "Noridian Healthcare Solutions, LLC"
+    }
+  }
+}
